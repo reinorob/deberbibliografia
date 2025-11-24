@@ -1,0 +1,166 @@
+body {
+    font-family: 'Arial', sans-serif;
+    line-height: 1.7;
+    margin: 0;
+    padding: 0;
+    background-color: #f4f4f4;
+    color: #333;
+}
+
+header {
+    background: #333;
+    color: #fff;
+    padding-top: 23px;
+    min-height: 75px;
+    border-bottom: #ADB588 5px solid;
+    text-align: center;
+}
+
+header h1 {
+    margin: 0;
+    padding-bottom: 10px;
+}
+
+header nav ul {
+    padding: 0;
+    list-style: none;
+}
+
+header nav ul li {
+    display: inline;
+    padding: 0 13px;
+}
+
+header a {
+    color: #fff;
+    text-decoration: none;
+    text-transform: uppercase;
+    font-size: 17px;
+}
+
+header a:hover {
+    color: #ADB588;
+    font-weight: bold;
+}
+
+main {
+    padding: 20px 0;
+    margin: 0 10%;
+    background: #fff;
+    box-shadow: 0 0 10px rgba(0,0,0,0.2);
+    border-radius: 5px;
+    margin-top: 20px;
+    margin-bottom: 20px;
+}
+
+section {
+    padding: 20px;
+    margin-bottom: 20px;
+}
+
+section h2 {
+    color: #333;
+    border-bottom: 5px solid #ADB588;
+    padding-bottom: 10px;
+    margin-bottom: 20px;
+}
+
+#biografia {
+    text-align: center;
+}
+
+.profile-pic {
+    width: 150px;
+    height: 150px;
+    border-radius: 40%;
+    object-fit: cover;
+    margin-bottom: 15px;
+    border: 5px solid #ADB588;
+}
+
+#biografia p {
+    max-width: 700px;
+    margin: 0 auto 20px auto;
+    text-align: justify;
+}
+
+#hobbies ul {
+    list-style: disc;
+    margin-left: 20px;
+}
+
+#formulario-contacto form {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 15px;
+    max-width: 500px;
+    margin: 0 auto;
+    padding: 20px;
+    border: 1px solid #ddd;
+    border-radius: 5px;
+    background-color: #f9f9f9;
+}
+
+#formulario-contacto label {
+    font-weight: bold;
+    margin-bottom: 5px;
+    color: #555;
+}
+
+#formulario-contacto input[type="text"],
+#formulario-contacto input[type="email"],
+#formulario-contacto textarea {
+    width: 100%;
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    box-sizing: border-box; 
+    font-size: 16px;
+}
+
+#formulario-contacto textarea {
+    resize: vertical; 
+}
+
+#formulario-contacto button {
+    background: #ADB588;
+    color: #fff;
+    padding: 12px 20px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 18px;
+    transition: background-color 0.2s ease;
+}
+
+#formulario-contacto button:hover {
+    background-color: #ADB588;
+}
+
+.success-message {
+    background-color: #d4edda;
+    color: #155724;
+    border: 1px solid #c3e6cb;
+    padding: 10px;
+    margin-bottom: 20px;
+    border-radius: 3px;
+    text-align: center;
+}
+
+.error-message {
+    background-color: #f8d7da;
+    color: #721c24;
+    border: 1px solid #f5c6cb;
+    padding: 10px;
+    margin-bottom: 20px;
+    border-radius: 5px;
+    text-align: center;
+}
+
+footer {
+    background: #333;
+    color: #fff;
+    text-align: center;
+    padding: 20px;
+    margin-top: 20px;
+}
